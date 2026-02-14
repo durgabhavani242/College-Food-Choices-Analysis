@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Choices Analysis</title>
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+    <style>
+        body, html { height: 100%; margin: 0; background-color: #ffffff; font-family: 'Segoe UI', sans-serif; }
+        
+        /* Fixed Header to ensure options are always on top */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            border-bottom: 1px solid #eee;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .logo { font-size: 24px; font-weight: bold; color: #2c3e50; }
+        .logo span { color: #e74c3c; } /* The red dot */
+
+        /* BOLD BLACK NAVIGATION OPTIONS */
+        nav a { 
+            color: #000000; 
+            margin-left: 20px; 
+            text-decoration: none; 
+            font-size: 14px; 
+            font-weight: 700; 
+            transition: 0.3s;
+        }
+        nav a:hover { color: #e74c3c; }
+
+        .main-wrapper { display: flex; flex-direction: column; align-items: center; width: 100%; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Food Choices Analysis<span>.</span></div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/dashboard1">D1</a> <a href="/dashboard2">D2</a>
+            <a href="/dashboard3">D3</a> <a href="/dashboard4">D4</a>
+            <a href="/story1">S1</a> <a href="/story2">S2</a>
+            <a href="/story3">S3</a> <a href="/story4">S4</a> <a href="/story5">S5</a>
+        </nav>
+    </header>
+    <div class="main-wrapper">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

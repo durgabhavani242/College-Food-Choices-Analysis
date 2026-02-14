@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    .hero-container { position: relative; width: 100%; overflow: hidden; }
+    .hero-img { width: 100%; height: auto; display: block; }
+    .hero-text {
+        position: absolute; 
+        top: 15%; 
+        right: 8%; 
+        color: #e74c3c;
+        font-family: 'Segoe UI Light', sans-serif; 
+        font-size: 55px;
+        font-weight: bold; 
+        line-height: 0.9; 
+        text-align: right;
+    }
+</style>
+
+<div class="hero-container">
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1400" class="hero-img">
+    <div class="hero-text">
+        A<br>COLLEGE<br>FOOD<br>CHOICES<br>CASE<br>STUDY
+    </div>
+</div>
+{% endblock %}

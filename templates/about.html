@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    .about-wrap { max-width: 1100px; margin: 50px auto; text-align: center; }
+    .about-title { color: #e74c3c; font-size: 42px; margin-bottom: 40px; font-family: 'Segoe UI Light', sans-serif; }
+    .about-flex { display: flex; gap: 40px; text-align: left; align-items: flex-start; }
+    .about-img { width: 50%; border-radius: 4px; }
+    .check-list { width: 50%; list-style: none; padding: 0; }
+    .check-list li { margin-bottom: 20px; position: relative; padding-left: 40px; color: #555; font-size: 16px; }
+    .check-list li::before { 
+        content: '✔'; position: absolute; left: 0; background: #e74c3c; color: white; 
+        width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; 
+    }
+</style>
+
+<div class="about-wrap">
+    <div style="color: #bdc3c7; letter-spacing: 3px; font-size: 12px; margin-bottom: 10px;">ABOUT</div>
+    <h1 class="about-title">ABOUT</h1>
+    <div class="about-flex">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&q=80&w=600" class="about-img">
+        <ul class="check-list">
+            <li>An analysis of food preferences among university students</li>
+            <li>Analyzed a dataset of 125 university student food records</li>
+            <li>Identified trends and preferences in different food categories</li>
+            <li>Visualized the data using Tableau for clear insights</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
